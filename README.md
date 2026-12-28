@@ -51,12 +51,12 @@ I care about clean, maintainable code, strict end-to-end TypeScript typing, lean
 
 ---
 
-### 💼 Experience & Current Focus  
-- **Software Developer @ Qtec Software Limited** *(1+ year)*  
-  - Started in frontend development and expanded into **backend and full-stack** delivery across production SaaS and fintech platforms.
-  - Working on **360 Ecom Manager**, a multi-tenant e-commerce SaaS platform featuring a Next.js Turborepo (merchant dashboard, offline-first POS, white-label storefront) and a Python/Django backend with Redis caching and Docker/Caddy deployment.
-  - Contributed to **Paperless**, a payment gateway platform—delivering Admin & Merchant panels, payment UI, RBAC permissions, multi-store support, IP whitelisting, settlement/commission logic, and Apache Kafka event syncing.
-  - Presented system architecture walkthroughs during monthly engineering meetings.
+### 💼 Professional Experience  
+**Software Developer @ Qtec Software Limited** *(1+ year)*  
+- Started in frontend development and expanded into **backend and full-stack** delivery across production SaaS and fintech systems.
+- **Multi-Tenant E-Commerce SaaS Platforms:** Contributing to merchant dashboards, offline-first POS workflows, white-label storefronts, and backend APIs with caching and containerized deployment.
+- **Payment Gateway & Fintech Systems:** Delivered Admin and Merchant panels, checkout/payment interfaces, role-based access control (RBAC), multi-store support, IP whitelisting, settlement/commission logic, and event-driven syncing.
+- Collaborated closely with cross-functional engineering teams and presented system architecture walkthroughs in monthly engineering reviews.
 
 ---
 
@@ -111,15 +111,7 @@ I care about clean, maintainable code, strict end-to-end TypeScript typing, lean
 
 ---
 
-### 📂 Selected Projects
-
-#### **360 Ecom Manager** *(Multi-Tenant E-Commerce SaaS — Beta)*
-A multi-tenant e-commerce platform built at Qtec Software Limited featuring a merchant dashboard, offline-first POS, and white-label storefront.  
-**Stack:** Next.js, TypeScript, Turborepo, Python, Django, Redis, Docker, Caddy
-
-#### **Paperless** *(Payment Gateway Platform)*
-End-to-end payment gateway interface and workflow platform with Admin & Merchant panels, RBAC, multi-store support, IP whitelisting, settlement/commission logic, and Kafka event syncing.  
-**Stack:** React, TypeScript, Java, Spring Boot, PostgreSQL, Apache Kafka
+### 📂 Personal Projects
 
 #### **[WayFind - Tourism Management Web Application](https://wayfind003.netlify.app)**
 A tourism web app where users can explore, book, and manage travel adventures.  
